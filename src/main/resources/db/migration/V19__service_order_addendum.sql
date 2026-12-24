@@ -1,0 +1,2 @@
+ALTER TABLE service_order_items ADD COLUMN pending_approval BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE service_order_decisions ADD COLUMN scope VARCHAR(20) NOT NULL DEFAULT 'ORDER';

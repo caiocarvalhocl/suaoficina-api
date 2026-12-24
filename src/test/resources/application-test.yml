@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: false
+
+admin:
+  email: test@test.com
+  password: test123
+
+jwt:
+  secret: dGVzdC1zZWNyZXQtZm9yLWgyLWludGVncmF0aW9uLXRlc3Rz
+
+logging:
+  level:
+    org.springframework: WARN
+    com.suaoficina: DEBUG
+
+app:
+  auth:
+    refresh-cookie-secure: false
+  mail:
+    retry-enabled: false
+  security:
+    totp-development-key: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=

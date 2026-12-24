@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    hikari:
+      connection-init-sql: SET TIME ZONE 'America/Sao_Paulo'
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  flyway:
+    enabled: true
+    baseline-on-migrate: false
+
+admin:
+  email: postgres@test.com
+  password: test123
+
+jwt:
+  secret: dGVzdC1zZWNyZXQtZm9yLXBvc3RncmVzLWludGVncmF0aW9uLXRlc3Rz
+
+logging:
+  level:
+    org.hibernate.SQL: WARN
+
+app:
+  mail:
+    retry-enabled: false
+  security:
+    totp-development-key: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=

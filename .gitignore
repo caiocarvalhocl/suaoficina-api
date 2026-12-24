@@ -1,0 +1,16 @@
+target/
+*.jar
+*.war
+*.class
+logs/
+*.log
+.env
+.factorypath
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+*.swp
+backups/
